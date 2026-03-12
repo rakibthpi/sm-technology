@@ -1,0 +1,957 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SM Technology</title>
+    <link href="./assets/css/style.css" rel="stylesheet" />
+  </head>
+  <body class="font-[Poppins] bg-white text-[#1a1a1a]">
+    <!-- =================  Start Header Section ================= -->
+    <header class="sticky top-0 z-50 transition-all duration-300">
+      <div class="max-w-[1200px] mx-auto px-5 lg:px-10 flex items-center justify-between py-4">
+        <!-- Logo -->
+        <a href="#home">
+          <img src="./assets/images/Logo.png" alt="FINTRIOX Logo" class="h-8 lg:h-9" />
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden lg:block">
+          <ul class="flex items-center gap-8 list-none">
+            <li>
+              <a
+                href="#services"
+                class="nav-link text-(--color-card) text-base font-medium no-underline hover:text-(--color-yellow) transition-colors"
+              >
+                Services
+              </a>
+            </li>
+            <li>
+              <a
+                href="#approach"
+                class="nav-link text-(--color-card) text-base font-medium no-underline hover:text-(--color-yellow) transition-colors"
+              >
+                About
+              </a>
+            </li>
+            <li>
+              <a
+                href="#booking"
+                class="nav-link text-(--color-card) text-base font-medium no-underline hover:text-(--color-yellow) transition-colors"
+              >
+                Contact
+              </a>
+            </li>
+            <!-- Desktop CTA -->
+            <button
+              class="relative bg-(--color-yellow) text-white font-bold text-sm px-6 py-2 rounded-full shadow-[4px_4px_0px_#1a1a1a] transition-all duration-150 ease-in-out hover:shadow-[2px_2px_0px_#1a1a1a] hover:translate-x-[2px] hover:translate-y-[2px] active:shadow-none active:translate-x-[4px] active:translate-y-[4px] cursor-pointer select-none"
+            >
+              Book a Free Consultation
+            </button>
+          </ul>
+        </nav>
+
+        <!-- Mobile Hamburger -->
+        <button
+          id="menuBtn"
+          class="lg:hidden flex flex-col gap-[5px] p-2 cursor-pointer bg-transparent border-none"
+          aria-label="Open menu"
+        >
+          <span class="block w-6 h-0.5 bg-(--color-dark) transition-all duration-300" id="bar1"></span>
+          <span class="block w-6 h-0.5 bg-(--color-dark) transition-all duration-300" id="bar2"></span>
+          <span class="block w-6 h-0.5 bg-(--color-dark) transition-all duration-300" id="bar3"></span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu Drawer -->
+      <div
+        id="mobileMenu"
+        class="lg:hidden hidden flex-col bg-[#1a1a1a] border-t border-[#2e2e2e] px-5 py-5 gap-4 absolute w-full left-0 top-full"
+      >
+        <a
+          href="#services"
+          class="nav-link text-white text-sm font-medium no-underline hover:text-[#F5A800] transition-colors py-2"
+        >
+          Services
+        </a>
+        <a
+          href="#approach"
+          class="nav-link text-white text-sm font-medium no-underline hover:text-[#F5A800] transition-colors py-2"
+        >
+          About
+        </a>
+        <a
+          href="#booking"
+          class="nav-link text-white text-sm font-medium no-underline hover:text-[#F5A800] transition-colors py-2"
+        >
+          Contact
+        </a>
+        <a href="#booking" class="btn-yellow text-center mt-2">Get Started</a>
+      </div>
+    </header>
+    <!-- ============  End Header Section    ================ -->
+
+    <!-- ============   Start Hero Section    ================ -->
+    <section
+      id="home"
+      class="bg-gradient-to-b from-[#ffffff] to-[#ffa60054] px-5 lg:px-10 pt-16 pb-20 lg:pt-[90px] lg:pb-[100px] text-center overflow-hidden relative h-svh"
+    >
+      <div class="max-w-[1200px] mx-auto">
+        <!-- Badge -->
+        <div class="mb-4 lg:mb-5">
+          <p class="text-[var(--color-dark)] text-base font-medium flex items-center justify-center gap-2">
+            <a href="#"><img class="w-12" src="assets/images/amazon.png" alt="img" /></a>
+            Your Full-Service
+            <span class="text-[var(--color-yellow)]">Amazon Partner</span>
+          </p>
+        </div>
+
+        <!-- Headline -->
+        <h1
+          class="text-[30px] sm:text-[38px] md:text-[44px] lg:text-[52px] font-black leading-[1.15] text-[var(--color-dark)] max-w-[700px] mx-auto mb-3"
+        >
+          Turn Your Amazon Struggles into Success—Save Time,
+          <span class="text-[#F5A800]">Maximize Profits!</span>
+        </h1>
+        <!-- CTA -->
+        <div class="mb-10 lg:mb-14">
+          <button
+            class="relative bg-(--color-yellow) text-white font-bold text-sm px-6 py-2 rounded-full shadow-[4px_4px_0px_#1a1a1a] transition-all duration-150 ease-in-out hover:shadow-[2px_2px_0px_#1a1a1a] hover:translate-x-[2px] hover:translate-y-[2px] active:shadow-none active:translate-x-[4px] active:translate-y-[4px] cursor-pointer select-none"
+          >
+            Book a Free Consultation
+          </button>
+        </div>
+
+        <!-- Floating Cards — hidden on small screens -->
+        <div class="absolute w-full left-0">
+          <div class="hidden sm:block absolute left-0 xl:left-44 -bottom-36 md:-bottom-28 xl:bottom-16">
+            <img class="w-full max-w-52 lg:max-w-64"  src="./assets/images/totalIncomes.png" alt="Total Incomes Chart" />
+          </div>
+          <div class="hidden sm:block absolute right-0 xl:right-44 -botom-36 md:-bottom-28 xl:bottom-16">
+            <img class="w-full max-w-52 lg:max-w-64"  src="./assets/images/review.png" alt="45k+ Users Rating" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===================  End Hero Section   ======================== -->
+
+    <!-- ===================  Start Amazon Market Section   ======================== -->
+    <section class="bg-white py-10 lg:py-12 px-5 lg:px-10">
+      <h2 class="text-center text-[15px] lg:text-[17px] font-bold text-[#111] mb-6 lg:mb-8">
+        Amazon Market Statistics Worldwide 2024
+      </h2>
+
+      <div class="max-w-[1200px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-5">
+        <!-- Card 1 -->
+        <div class="border border-[#e5e5e5] rounded-xl p-5 lg:p-7 shadow-sm">
+          <div class="text-[26px] lg:text-[32px] font-black leading-tight text-[#111]">600 million</div>
+          <div class="text-[12px] lg:text-[13px] text-[#777] mt-2 leading-relaxed">Amazon Offers Over Products</div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="border border-[#e5e5e5] rounded-xl p-5 lg:p-7 shadow-sm">
+          <div class="text-[26px] lg:text-[32px] font-black leading-tight text-[#111]">$638.0 billion</div>
+          <div class="text-[12px] lg:text-[13px] text-[#777] mt-2 leading-relaxed">Amazon Global Net Sales Revenue</div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="border border-[#e5e5e5] rounded-xl p-5 lg:p-7 shadow-sm">
+          <div class="text-[26px] lg:text-[32px] font-black leading-tight text-[#111]">11.95 million</div>
+          <div class="text-[12px] lg:text-[13px] text-[#777] mt-2 leading-relaxed">Amazon Handles Orders Daily.</div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="border border-[#e5e5e5] rounded-xl p-5 lg:p-7 shadow-sm">
+          <div class="text-[26px] lg:text-[32px] font-black leading-tight text-[#111]">$1.6 billion</div>
+          <div class="text-[12px] lg:text-[13px] text-[#777] mt-2 leading-relaxed">
+            Amazon Average Daily Sales Revenue
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===================  End Amazon Market Section   ======================== -->
+
+    <!-- ===================  Start Amazon Partner Section   ======================== -->
+    <section class="bg-white py-14 lg:py-20 px-5 lg:px-10">
+      <div class="max-w-[740px] w-full mx-auto">
+        <!-- Text -->
+        <div class="text-center">
+          <div class="mb-4">
+            <p class="text-[var(--color-dark)] text-base font-medium flex items-center justify-center gap-2">
+              <a href="#"><img class="w-12" src="assets/images/amazon.png" alt="img" /></a>
+              Our
+              <span class="text-[var(--color-yellow)]">Story</span>
+            </p>
+          </div>
+          <h2 class="text-[26px] sm:text-[30px] lg:text-[36px] font-black leading-[1.25] text-[#1a1a1a] mb-4">
+            Strategize With Amazon Sales? Scale for your Business—
+            <span class="text-[#F5A800]">Faster, Smarter</span>
+            &amp; Stress-free!
+          </h2>
+          <p class="text-sm sm:text-base lg:text-lg text-[var(--color-card)] leading-[1.75] mb-7">
+            Amazon is complex, but success doesn’t have to be. At
+            <span class="text-[#F5A800]">FINTRIXX</span>
+            , we help sellers increase sales, optimize ads, rank higher, and expand into new markets —without wasting
+            time or money. 🎯 Let’s turn your struggles into scalable success!
+          </p>
+          <button
+            class="relative bg-(--color-yellow) text-white font-bold text-sm px-6 py-2 rounded-full shadow-[4px_4px_0px_#1a1a1a] transition-all duration-150 ease-in-out hover:shadow-[2px_2px_0px_#1a1a1a] hover:translate-x-[2px] hover:translate-y-[2px] active:shadow-none active:translate-x-[4px] active:translate-y-[4px] cursor-pointer select-none"
+          >
+            Book a Free Strategy Call
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- ============  End Amazon Partner Section   ============= -->
+
+    <!-- ==========  WHY CHOOSE US   =========== -->
+    <section class="bg-[#1e1e1e] py-14 lg:py-20 px-5 lg:px-10">
+      <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-3 items-center">
+        <!-- Text -->
+        <div>
+          <div class="mb-4">
+            <p class="text-white text-base font-medium flex items-center gap-2">
+              <a href="#"><img class="w-12" src="assets/images/amazon.png" alt="img" /></a>
+              Why
+              <span class="text-[var(--color-yellow)]">Choose Us</span>
+            </p>
+          </div>
+          <h2 class="text-[26px] sm:text-[30px] lg:text-[36px] font-black leading-[1.25] text-white mb-4">
+            Why Choose
+            <span class="text-[#F5A800]">FINTRIOX?</span>
+          </h2>
+          <p class="text-sm sm:text-base lg:text-lg text-white leading-[1.75] mb-7">
+            Amazon is tough—we make it easy. At FINTRIXX, we help sellers rank higher, scale faster, & sell smarter. We
+            analyze trends, optimize ads, manage inventory, & protect your account so you can focus on your business. 🚀
+            <br />
+            No more guesswork. No more wasted money. Just real results.
+          </p>
+          <a href="#booking" class="btn-yellow">Let's Talk →</a>
+        </div>
+
+        <!-- Image -->
+        <div class="flex justify-center">
+          <img
+            src="./assets/images/whychooseus.png"
+            alt="Why Choose FINTRIOX"
+            class="max-w-[340px] sm:max-w-[420px] lg:max-w-[480px] w-full"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========  Start Service Area  ========== -->
+    <section class="bg-white py-14 lg:py-20 px-5 lg:px-10 text-center" id="services">
+      <div class="max-w-[1200px] mx-auto">
+        <!-- Header -->
+        <div class="mb-10 lg:mb-14">
+          <div class="mb-4">
+            <p class="text-[var(--color-dark)] text-base font-medium flex items-center justify-center gap-2">
+              <a href="#"><img class="w-12" src="assets/images/amazon.png" alt="img" /></a>
+              Our
+              <span class="text-[var(--color-yellow)]">Services</span>
+            </p>
+          </div>
+          <h2 class="text-[30px] sm:text-[36px] lg:text-[42px] font-black text-[#1a1a1a]">
+            Scale Smarter,
+            <span class="text-[#F5A800]">Sell Faster</span>
+          </h2>
+          <p class="text-lg text-[var(--color-card)] leading-[1.75] mb-7">
+            We handle everything Amazon so you can focus on growing.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 lg:gap-6">
+          <!-- Card 1: Amazon Growth & Advertising -->
+          <div
+            class="bg-white rounded-[14px] p-6 lg:p-8 border border-[#e8e8e8] shadow-sm hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-0.5 transition-all duration-200 relative"
+          >
+            <div class="flex flex-col-reverse sm:flex-row items-center justify-between gap-2 pb-5 sm:pb-0">
+              <h4 class="text-base font-bold text-[#F5A800]">Amazon Growth & Advertising</h4>
+              <img src="./assets/images/speed.png" alt="img" class="w-14 h-14 object-contain" />
+            </div>
+            <!-- Orange left border divider -->
+            <div class="hidden sm:block w-[3px] h-8 -mt-3 bg-[#ffa6005d] rounded-full mb-2"></div>
+            <!-- Checklist -->
+            <ul class="space-y-2">
+              <li class="flex items-start text-left gap-2 text-[13px] text-[#444] leading-[1.6]">
+                <img src="./assets/images/check.png" alt="check" class="w-4 h-4 mt-0.5 shrink-0" />
+                <span>
+                  <span class="font-medium">Bid & Budget Optimization</span>
+                  – Higher ROI, lower ACOS.
+                </span>
+              </li>
+              <li class="flex items-start text-left gap-2 text-[13px] text-[#444] leading-[1.6]">
+                <img src="./assets/images/check.png" alt="check" class="w-4 h-4 mt-0.5 shrink-0" />
+                <span>
+                  <span class="font-medium">Monthly PPC Strategy</span>
+                  – Tailored for long-term growth.
+                </span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 2: SEO & Product Ranking -->
+          <div
+            class="bg-white rounded-[14px] p-6 lg:p-8 border border-[#e8e8e8] shadow-sm hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-0.5 transition-all duration-200 relative"
+          >
+            <div class="flex flex-col-reverse sm:flex-row items-center justify-between gap-2 pb-5 sm:pb-0">
+              <h4 class="text-base font-bold text-[#F5A800]">SEO & Product Ranking</h4>
+              <img src="./assets/images/seo.png" alt="img" class="w-14 h-14 object-contain" />
+            </div>
+            <!-- Orange left border divider -->
+            <div class="hidden sm:block w-[3px] h-8 -mt-3 bg-[#ffa6005d] rounded-full mb-2"></div>
+            <!-- Checklist -->
+            <ul class="space-y-2">
+              <li class="flex items-start text-left gap-2 text-[13px] text-[#444] leading-[1.6]">
+                <img src="./assets/images/check.png" alt="check" class="w-4 h-4 mt-0.5 shrink-0" />
+                <span class="font-medium">Organic & Sponsored Ranking – More visibility, more sales</span>
+              </li>
+              <li class="flex items-start text-left gap-2 text-[13px] text-[#444] leading-[1.6]">
+                <img src="./assets/images/check.png" alt="check" class="w-4 h-4 mt-0.5 shrink-0" />
+                <span class="font-medium">Keyword & Competitor Analysis – Stay ahead of the competition.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 3: Inventory & Account Management -->
+          <div
+            class="bg-white rounded-[14px] p-6 lg:p-8 border border-[#e8e8e8] shadow-sm hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-0.5 transition-all duration-200 relative"
+          >
+            <div class="flex flex-col-reverse sm:flex-row items-center justify-between gap-2 pb-5 sm:pb-0">
+              <h4 class="text-base font-bold text-[#F5A800]">Inventory & Account Management</h4>
+              <img src="./assets/images/inventory.png" alt="img" class="w-14 h-14 object-contain" />
+            </div>
+            <!-- Orange left border divider -->
+            <div class="hidden sm:block w-[3px] h-8 -mt-3 bg-[#ffa6005d] rounded-full mb-2"></div>
+            <!-- Checklist -->
+            <ul class="space-y-2">
+              <li class="flex items-start text-left gap-2 text-[13px] text-[#444] leading-[1.6]">
+                <img src="./assets/images/check.png" alt="check" class="w-4 h-4 mt-0.5 shrink-0" />
+                <span class="font-medium">Inventory Forecasting & Restocking – No stockouts, no overstocking.</span>
+              </li>
+              <li class="flex items-start text-left gap-2 text-[13px] text-[#444] leading-[1.6]">
+                <img src="./assets/images/check.png" alt="check" class="w-4 h-4 mt-0.5 shrink-0" />
+                <span class="font-medium">Amazon Account Health & Compliance – Avoid suspensions & violations.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 4: Scaling & Expansion -->
+          <div
+            class="bg-white rounded-[14px] p-6 lg:p-8 border border-[#e8e8e8] shadow-sm hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-0.5 transition-all duration-200 relative"
+          >
+            <div class="flex flex-col-reverse sm:flex-row items-center justify-between gap-2 pb-5 sm:pb-0">
+              <h4 class="text-base font-bold text-[#F5A800]">Scaling & Expansion</h4>
+              <img src="./assets/images/world.png" alt="img" class="w-14 h-14 object-contain" />
+            </div>
+            <!-- Orange left border divider -->
+            <div class="hidden sm:block w-[3px] h-8 -mt-3 bg-[#ffa6005d] rounded-full mb-2"></div>
+            <!-- Checklist -->
+            <ul class="space-y-2">
+              <li class="flex items-start text-left gap-2 text-[13px] text-[#444] leading-[1.6]">
+                <img src="./assets/images/check.png" alt="check" class="w-4 h-4 mt-0.5 shrink-0" />
+                <span class="font-medium">Launching New Products – Market research-backed success.</span>
+              </li>
+              <li class="flex items-start text-left gap-2 text-[13px] text-[#444] leading-[1.6]">
+                <img src="./assets/images/check.png" alt="check" class="w-4 h-4 mt-0.5 shrink-0" />
+                <span class="font-medium">International Expansion – Sell beyond borders with ease.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ==========  End Service Area  ========== -->
+
+    <!-- ============== Start Our Approach  =========== -->
+    <section class="bg-[#1a1a1a] py-14 lg:py-20 px-5 lg:px-10" id="approach">
+      <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-[60px] items-center">
+        <!-- Left: Two overlapping images -->
+        <div class="relative flex justify-center items-center">
+          <div>
+            <img src="./assets/images/approach.png" alt="Growth" class="w-full h-full object-cover" />
+          </div>
+        </div>
+
+        <!-- Right: Content -->
+        <div class="order-1 lg:order-2">
+          <!-- Heading -->
+          <h1 class="text-[28px] sm:text-[32px] lg:text-[38px] font-black text-white mb-7 leading-[1.2]">
+            Our
+            <span class="text-[#F5A800]">Approach</span>
+          </h1>
+
+          <!-- Mission block -->
+          <div class="flex items-center gap-3 border-l-[3px] border-[#ECECEC33] pl-4 py-1 mb-1">
+            <span class="text-lg">🎯</span>
+            <h3 class="text-white font-bold text-[15px]">Mission</h3>
+          </div>
+
+          <!-- Divider -->
+          <div class="w-full h-px bg-[#333] my-4"></div>
+
+          <!-- Vision block -->
+          <div class="border-l-[3px] border-[#f5a7007c] pl-4 pb-2">
+            <div class="flex items-center gap-3 py-1 mb-3">
+              <span class="text-lg">🌍</span>
+              <h3 class="text-white font-bold text-[15px]">Vision</h3>
+            </div>
+            <p class="text-white text-sm md:text-base leading-[1.75] mb-7">
+              Founded in 1983, SecureWealth was created to address the challenges of traditional banking—long queues,
+              complicated processes, and limited access. We started with a vision to make banking simple, accessible,
+              and convenient for everyone. Today, we proudly serve 7+ million users, helping them manage their finances
+              with ease.
+            </p>
+            <!-- CTA Button -->
+            <button
+              class="bg-[var(--color-yellow)] border-2 border-[#F5A800] text-white font-bold text-[13px] px-7 py-2.5 rounded-full shadow-[3px_3px_0px_#ffffff] transition-all duration-150 ease-in-out hover:shadow-[1px_1px_0px_#ffffff] hover:translate-x-[2px] hover:translate-y-[2px] active:shadow-none active:translate-x-[3px] active:translate-y-[3px] cursor-pointer select-none"
+            >
+              Book a Free Strategy Call
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ============== End Our Approach  =========== -->
+
+    <!-- ========== Start Growth Business ========== -->
+    <section class="bg-white py-14 lg:py-20 px-5 lg:px-10 text-center">
+      <div class="max-w-[1200px] mx-auto">
+        <!-- Header -->
+        <div class="mb-10 lg:mb-14 max-w-[400px] w-full mx-auto">
+          <div class="mb-4">
+            <p class="text-[var(--color-dark)] text-base font-medium flex items-center justify-center gap-2">
+              <a href="#"><img class="w-12" src="assets/images/amazon.png" alt="img" /></a>
+              Growth
+              <span class="text-[var(--color-yellow)]">Busines</span>
+            </p>
+          </div>
+          <h2 class="text-[30px] sm:text-[36px] lg:text-[42px] font-black text-[#1a1a1a]">
+            The Harsh Reality of Selling on
+            <span class="text-[#F5A800]">Amazon</span>
+          </h2>
+          <p class="text-sm sm:text-base lg:text-lg text-[var(--color-card)] leading-[1.75] mb-7">
+            Selling on Amazon is tough. Do these struggles sound familiar? Without the right strategy, you’re losing
+            money, time, and opportunities.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-5">
+          <!-- Card 1: Amazon Growth & Advertising -->
+          <div
+            class="bg-white rounded-[14px] p-6 lg:p-8 border border-[#e8e8e8] shadow-sm hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-0.5 transition-all duration-200 relative"
+          >
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="text-base font-bold text-[#F5A800]">Lost in Competition?</h4>
+            </div>
+            <div class="w-[3px] h-8 bg-[#ffa6005d] rounded-full my-2"></div>
+            <ul class="space-y-2">
+              <li class="flex items-start gap-2 text-[13px] text-[#444] leading-[1.6]">
+                10M+ sellers & 350M+ product how do you stand out?
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 2: SEO & Product Ranking -->
+          <div
+            class="bg-white rounded-[14px] p-6 lg:p-8 border border-[#e8e8e8] shadow-sm hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-0.5 transition-all duration-200 relative"
+          >
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="text-base font-bold text-[#F5A800]">Burning Cash on Ads?</h4>
+            </div>
+            <div class="w-[3px] h-8 bg-[#ffa6005d] rounded-full my-2"></div>
+            <ul class="space-y-2">
+              <li class="flex items-start gap-2 text-[13px] text-[#444] leading-[1.6]">
+                PPC feels like a money pit with no returns.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 3: Inventory & Account Management -->
+          <div
+            class="bg-white rounded-[14px] p-6 lg:p-8 border border-[#e8e8e8] shadow-sm hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-0.5 transition-all duration-200 relative"
+          >
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="text-base font-bold text-[#F5A800]">Low Rankings?</h4>
+            </div>
+            <div class="w-[3px] h-8 bg-[#ffa6005d] rounded-full my-2"></div>
+            <ul class="space-y-2">
+              <li class="flex items-start gap-2 text-[13px] text-[#444] leading-[1.6]">
+                Amazon’s complex algorithms keep changing.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 4: Scaling & Expansion -->
+          <div
+            class="bg-white rounded-[14px] p-6 lg:p-8 border border-[#e8e8e8] shadow-sm hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-0.5 transition-all duration-200 relative"
+          >
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="text-base font-bold text-[#F5A800]">Inventory Headaches?</h4>
+            </div>
+            <div class="w-[3px] h-8 bg-[#ffa6005d] rounded-full my-2"></div>
+            <ul class="space-y-2">
+              <li class="flex items-start gap-2 text-[13px] text-[#444] leading-[1.6]">
+                Stockouts, overstocking, at the wrong time?
+              </li>
+            </ul>
+          </div>
+          <!-- Card 5: Scaling & Expansion -->
+          <div
+            class="bg-white rounded-[14px] p-6 lg:p-8 border border-[#e8e8e8] shadow-sm hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-0.5 transition-all duration-200 relative"
+          >
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="text-base font-bold text-[#F5A800]">Risk of Account Suspension?</h4>
+            </div>
+            <div class="w-[3px] h-8 bg-[#ffa6005d] rounded-full my-2"></div>
+            <ul class="space-y-2">
+              <li class="flex items-start gap-2 text-[13px] text-[#444] leading-[1.6]">
+                Amazon’s strict policies make selling stressful.
+              </li>
+            </ul>
+          </div>
+          <!-- Card 6: Scaling & Expansion -->
+          <div
+            class="bg-white rounded-[14px] p-6 lg:p-8 border border-[#e8e8e8] shadow-sm hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-0.5 transition-all duration-200 relative"
+          >
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="text-base font-bold text-[#F5A800]">Wasting Time & Getting Stuck?</h4>
+            </div>
+            <div class="w-[3px] h-8 bg-[#ffa6005d] rounded-full my-2"></div>
+            <ul class="space-y-2">
+              <li class="flex items-start gap-2 text-[13px] text-[#444] leading-[1.6]">
+                Managing it all alone is overwhelming
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="mt-5 md:mt-7 lg:mt-10">
+          <button
+            class="relative bg-(--color-yellow) text-white font-bold text-sm px-6 py-2 rounded-full shadow-[4px_4px_0px_#1a1a1a] transition-all duration-150 ease-in-out hover:shadow-[2px_2px_0px_#1a1a1a] hover:translate-x-[2px] hover:translate-y-[2px] active:shadow-none active:translate-x-[4px] active:translate-y-[4px] cursor-pointer select-none"
+          >
+            Talk to an Expert
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- ========== End Growth Business ========== -->
+
+    <!-- ========== Start Growth Business ========== -->
+    <section class="bg-[var(--color-dark)] py-14 lg:py-20 px-5 lg:px-10 text-center">
+      <div class="max-w-[1200px] mx-auto">
+        <!-- Header -->
+        <div class="mb-10 lg:mb-14 max-w-[400px] w-full mx-auto">
+          <div class="mb-4">
+            <p class="text-white text-base font-medium flex items-center justify-center gap-2">
+              <a href="#"><img class="w-12" src="assets/images/amazon.png" alt="img" /></a>
+              Growth
+              <span class="text-[var(--color-yellow)]">Busines</span>
+            </p>
+          </div>
+          <h2 class="text-[30px] sm:text-[36px] lg:text-[42px] font-black text-white leading-[1.2]">
+            How We Help You Win on
+            <span class="text-[var(--color-yellow)]">Amazon</span>
+          </h2>
+          <p class="text-sm sm:text-base lg:text-lg text-white leading-[1.75] mb-7">
+            At FINTRIXX, we don’t guess—we use data-driven strategies to scale your business.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-5">
+          <!-- Card 1: Amazon Growth & Advertising -->
+          <div class="bg-(--color-card) rounded-[14px] p-6 lg:p-8">
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="text-base font-bold text-[var(--color-yellow)]">We Make You Stand Out</h4>
+            </div>
+            <div class="w-[3px] h-8 bg-[#ffa60036] rounded-full my-2"></div>
+            <ul class="space-y-2">
+              <li class="flex items-start gap-2 text-[13px] text-white leading-[1.6]">
+                Targeted marketing to reach the right buyers.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 2: SEO & Product Ranking -->
+          <div class="bg-(--color-card) rounded-[14px] p-6 lg:p-8">
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="text-base font-bold text-[var(--color-yellow)]">We Fix Your Rankings</h4>
+            </div>
+            <div class="w-[3px] h-8 bg-[#ffa60036] rounded-full my-2"></div>
+            <ul class="space-y-2">
+              <li class="flex items-start gap-2 text-[13px] text-white leading-[1.6]">
+                SEO, keywords & ads for visibility.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 3: Inventory & Account Management -->
+          <div class="bg-(--color-card) rounded-[14px] p-6 lg:p-8">
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="text-base font-bold text-[var(--color-yellow)]">We Optimize Your Ads</h4>
+            </div>
+            <div class="w-[3px] h-8 bg-[#ffa60036] rounded-full my-2"></div>
+            <ul class="space-y-2">
+              <li class="flex items-start gap-2 text-[13px] text-white leading-[1.6]">
+                No wasted budget—only high ROI advertising.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Card 4: Scaling & Expansion -->
+          <div class="bg-(--color-card) rounded-[14px] p-6 lg:p-8">
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="text-base font-bold text-[var(--color-yellow)]">We Manage Your Inventory</h4>
+            </div>
+            <div class="w-[3px] h-8 bg-[#ffa60036] rounded-full my-2"></div>
+            <ul class="space-y-2">
+              <li class="flex items-start gap-2 text-[13px] text-white leading-[1.6]">
+                So you never run out of stock or overstock.
+              </li>
+            </ul>
+          </div>
+          <!-- Card 5: Scaling & Expansion -->
+          <div class="bg-(--color-card) rounded-[14px] p-6 lg:p-8">
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="text-base font-bold text-[var(--color-yellow)]">We Keep Your Account Safe</h4>
+            </div>
+            <div class="w-[3px] h-8 bg-[#ffa60036] rounded-full my-2"></div>
+            <ul class="space-y-2">
+              <li class="flex items-start gap-2 text-[13px] text-white leading-[1.6]">
+                Avoid suspensions, policy violations & account risks.
+              </li>
+            </ul>
+          </div>
+          <!-- Card 6: Scaling & Expansion -->
+          <div class="bg-(--color-card) rounded-[14px] p-6 lg:p-8">
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="text-base font-bold text-[var(--color-yellow)]">We Scale Your Business</h4>
+            </div>
+            <div class="w-[3px] h-8 bg-[#ffa60036] rounded-full my-2"></div>
+            <ul class="space-y-2">
+              <li class="flex items-start gap-2 text-[13px] text-white leading-[1.6]">
+                Expansion, market entry & growth.
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="mt-5 md:mt-7 lg:mt-10">
+          <button
+            class="bg-(--color-yellow) border-2 border-[#F5A800] text-white font-bold text-[13px] px-7 py-2.5 rounded-full shadow-[3px_3px_0px_#ffffff] transition-all duration-150 ease-in-out hover:shadow-[1px_1px_0px_#ffffff] hover:translate-x-[2px] hover:translate-y-[2px] active:shadow-none active:translate-x-[3px] active:translate-y-[3px] cursor-pointer select-none"
+          >
+            Talk to an Expert
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- ========== End Growth Business ========== -->
+
+    <!-- ========== Start Scale Your Business ========== -->
+    <section class="bg-[#FBFBFB] py-16 lg:py-24 px-5 lg:px-10" id="booking">
+      <div class="max-w-[1200px] mx-auto">
+        <!-- Section header -->
+        <div class="text-center mb-12">
+          <div class="mb-5 flex justify-center items-center gap-2">
+            <span class="bg-[#F5A800] p-1.5 rounded flex items-center justify-center">
+              <img class="w-5 h-5 object-contain" src="assets/images/amazon.png" alt="Amazon" />
+            </span>
+            <span class="text-[15px] font-bold text-[#1a1a1a]">
+              Contact
+              <span class="text-[#F5A800]">Us</span>
+            </span>
+          </div>
+          <h2 class="text-[40px] sm:text-[48px] lg:text-[56px] font-black text-[#1a1a1a] leading-[1.1] mb-4">
+            Let's Scale Your
+            <span class="text-[#F5A800]">Business!</span>
+          </h2>
+          <p class="text-sm sm:text-base lg:text-lg text-[#1a1a1a] font-medium opacity-90">FINTRIXX &ndash; Your Amazon Growth Partner</p>
+        </div>
+
+        <!-- Booking Card -->
+        <div class="booking-card flex flex-col md:flex-row bg-white">
+          <!-- Ribbon -->
+          <div class="calendly-ribbon">
+            <span>POWERED BY</span>
+            Calendly
+          </div>
+
+          <!-- Left Column -->
+          <div class="booking-left p-4 md:p-10 w-full md:w-[45%] flex flex-col"> 
+            <div class="mb-4">
+              <span class="text-[#777] font-bold text-lg">Naim</span>
+            </div>
+            <h3 class="text-[28px] lg:text-[32px] font-bold text-[#1a3a5a] leading-[1.2] mb-8">
+              Book Your Strategy Session: Accelerate Your Growth!
+            </h3>
+
+            <div class="flex flex-col gap-5 mb-auto">
+              <div class="flex items-center gap-3 text-[#555] font-semibold">
+                <svg class="w-5 h-5 text-[#777]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                  />
+                </svg>
+                <span>30 min</span>
+              </div>
+              <div class="flex items-start gap-3 text-[#555] font-semibold leading-relaxed">
+                <svg class="w-5 h-5 text-[#777] mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"
+                  />
+                </svg>
+                <span>Web conferencing details provided upon confirmation.</span>
+              </div>
+            </div>
+
+            <div class="mt-12">
+              <a href="#" class="text-[#0069ff] text-sm font-semibold hover:underline">Cookie settings</a>
+            </div>
+          </div>
+
+          <!-- Right Column -->
+          <div class="booking-right p-4 md:p-10 w-full md:w-[55%]">
+            <h4 class="text-[20px] font-bold text-[#1a3a5a] mb-8">Select a Date & Time</h4>
+
+            <!-- Month Picker -->
+            <div class="flex items-center justify-center gap-6 mb-8 text-[#1a3a5a] font-bold">
+              <button id="prevMonth" class="w-8 h-8 flex items-center justify-center rounded-full hover:bg-gray-100 transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+                </svg>
+              </button>
+              <span id="currentMonthYear" class="text-base select-none mini-w-[120px] text-center">March 2025</span>
+              <button
+                id="nextMonth"
+                class="w-10 h-10 flex items-center justify-center rounded-full bg-[#eef5ff] text-[#0069ff] hover:bg-[#deecff] transition-colors"
+              >
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+
+            <!-- Calendar Grid -->
+            <div class="grid grid-cols-7 gap-y-4 text-center mb-8" id="calendarGrid">
+              <div class="cal-header-day">MON</div>
+              <div class="cal-header-day">TUE</div>
+              <div class="cal-header-day">WED</div>
+              <div class="cal-header-day">THU</div>
+              <div class="cal-header-day">FRI</div>
+              <div class="cal-header-day">SAT</div>
+              <div class="cal-header-day">SUN</div>
+
+              <!-- Dates row 1 -->
+              <div class="text-[#ccc] text-sm py-3"></div>
+              <div class="text-[#ccc] text-sm py-3"></div>
+              <div class="text-[#ccc] text-sm py-3"></div>
+              <div class="text-[#ccc] text-sm py-3"></div>
+              <div class="text-[#ccc] text-sm py-3"></div>
+              <div class="text-[#777] text-sm font-semibold py-3">1</div>
+              <div class="text-[#777] text-sm font-semibold py-3">2</div>
+
+              <!-- Dates row 2 -->
+              <div class="text-[#777] text-sm font-semibold py-3">3</div>
+              <div class="text-[#777] text-sm font-semibold py-3">4</div>
+              <div class="relative flex flex-col items-center">
+                <div class="text-[#777] text-sm font-semibold py-3 cursor-pointer">5</div>
+                <div class="w-1 h-1 bg-gray-400 rounded-full absolute bottom-1"></div>
+              </div>
+              <div class="cal-date active-date">6</div>
+              <div class="cal-date active-date">7</div>
+              <div class="text-[#777] text-sm font-semibold py-3">8</div>
+              <div class="text-[#777] text-sm font-semibold py-3">9</div>
+
+              <!-- Dates row 3 -->
+              <div class="cal-date active-date">10</div>
+              <div class="cal-date active-date">11</div>
+              <div class="cal-date active-date">12</div>
+              <div class="cal-date active-date">13</div>
+              <div class="cal-date active-date">14</div>
+              <div class="text-[#777] text-sm font-semibold py-3">15</div>
+              <div class="text-[#777] text-sm font-semibold py-3">16</div>
+
+              <!-- Dates row 4 -->
+              <div class="cal-date active-date">17</div>
+              <div class="cal-date active-date">18</div>
+              <div class="cal-date active-date">19</div>
+              <div class="cal-date active-date">20</div>
+              <div class="cal-date active-date">21</div>
+              <div class="text-[#777] text-sm font-semibold py-3">22</div>
+              <div class="text-[#777] text-sm font-semibold py-3">23</div>
+
+              <!-- Dates row 5 -->
+              <div class="cal-date active-date">24</div>
+              <div class="cal-date active-date">25</div>
+              <div class="cal-date active-date">26</div>
+              <div class="cal-date active-date">27</div>
+              <div class="cal-date active-date">28</div>
+              <div class="text-[#777] text-sm font-semibold py-3">29</div>
+              <div class="text-[#777] text-sm font-semibold py-3">30</div>
+
+              <!-- Dates row 6 -->
+              <div class="cal-date active-date">31</div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
+              <div></div>
+            </div>
+
+            <!-- Timezone -->
+            <div class="flex flex-col gap-2">
+              <span class="text-sm font-bold text-[#1a3a5a]">Time zone</span>
+              <div class="relative inline-block w-full">
+                <select id="timezoneSelect" class="w-full appearance-none bg-transparent border-none py-1 pr-8 text-[#1a3a5a] text-sm font-semibold cursor-pointer focus:outline-none">
+                  <option value="Asia/Dhaka">Asia/Dhaka (3:00pm)</option>
+                  <option value="UTC">UTC (9:00am)</option>
+                  <option value="America/New_York">America/New_York (4:00am)</option>
+                  <option value="Europe/London">Europe/London (9:00am)</option>
+                  <option value="Asia/Tokyo">Asia/Tokyo (6:00pm)</option>
+                </select>
+                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-[#1a3a5a]">
+                  <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+                <div class="absolute left-[-22px] top-[1px]">
+                  <svg class="w-4 h-4 text-[#1a3a5a]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9h18"
+                    />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section Footer -->
+        <div class="mt-8 flex flex-col md:flex-row items-center justify-center gap-6 md:gap-12">
+          <a
+            href="mailto:leadsbridgedemo@example.com"
+            class="flex items-center gap-2 text-[13px] text-[#555] font-medium"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+              />
+            </svg>
+            <span>leadsbridgedemo@example.com</span>
+          </a>
+          <p class="text-[13px] text-[#555] font-medium">
+            <span class="text-[#F5A800]">Note:</span>
+            Have a question? Need a strategy? We're here to help.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- ========== End Scale Your Business ========== -->
+
+    <!-- ===================  Start Footer Section   ======================== -->
+    <footer class="bg-[var(--color-dark)]">
+      <div class="max-w-[1240px] mx-auto px-5 lg:px-10">
+        <div class="grid grid-cols-4 pt-12">
+          <!-- Brand -->
+          <div class="flex flex-col gap-6 col-span-4 md:col-span-2">
+            <a href="#"><img src="./assets/images/Logo.png" alt="FINTRIOX Logo" class="h-8 md:h-9" /></a>
+            <p class="text-base text-white leading-relaxed max-w-[280px]">
+              Your dedicated partner for strategic Amazon growth, scaling your business with data-driven results.
+            </p>
+            <div class="flex gap-4 mt-2">
+              <!-- Social links placeholder -->
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="flex flex-col gap-6 col-span-4 sm:col-span-2 md:col-span-1">
+            <h5 class="text-[13px] font-bold text-white md:mb-4 uppercase tracking-[0.8px]">Quick Links</h5>
+            <ul class="list-none space-y-2.5">
+              <li>
+                <a
+                  href="#home"
+                  class="nav-link text-sm text-[#888] no-underline hover:text-[#F5A800] transition-colors"
+                >
+                  Home
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#approach"
+                  class="nav-link text-sm text-[#888] no-underline hover:text-[#F5A800] transition-colors"
+                >
+                  About
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#services"
+                  class="nav-link text-sm text-[#888] no-underline hover:text-[#F5A800] transition-colors"
+                >
+                  Services
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#booking"
+                  class="nav-link text-sm text-[#888] no-underline hover:text-[#F5A800] transition-colors"
+                >
+                  Contact
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Get In Touch -->
+          <div class="flex flex-col gap-6 col-span-4 mt-5 sm:mt-0 sm:col-span-2 md:col-span-1">
+            <h5 class="text-sm sm:text-base font-bold text-white md:mb-4 uppercase tracking-[0.8px]">Contact</h5>
+            <ul class="list-none space-y-2.5">
+              <li>
+                <a
+                  href="mailto:hello@fintriox.com"
+                  class="text-sm text-[#888] no-underline hover:text-[#F5A800] transition-colors"
+                >
+                  hello@fintriox.com
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bottom bar: stacked on mobile, row on md+ -->
+        <div
+          class="flex flex-col md:flex-row text-center md:text-left text-base md:items-center md:justify-between gap-4 pt-6 text-[12px] text-white/50 py-5"
+        >
+          <span class="text-sm md:text-base">© 2025 Copyright Amazon</span>
+          <div class="flex flex-wrap justify-center md:justify-end gap-3 md:gap-5">
+            <a
+              href="#"
+              class="text-white/50 text-sm md:text-base font-medium no-underline hover:text-[#F5A800] transition-colors"
+            >
+              Privacy Policy
+            </a>
+            <a
+              href="#"
+              class="text-white/50 text-sm md:text-base font-medium no-underline hover:text-[#F5A800] transition-colors"
+            >
+              Terms & Conditions
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- ===================  End Footer Section   ======================== -->
+
+    <!-- JS -->
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,197 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap");
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-yellow: #ffa500;
+    --color-dark: #151515;
+    --color-card: #4f4d4d;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Oswald", sans-serif;
+    background: #fff;
+    color: #1a1a1a;
+  }
+}
+
+@layer components {
+  /* ---- Yellow CTA Button ---- */
+  .btn-yellow {
+    display: inline-block;
+    background-color: #f5a800;
+    color: #1a1a1a;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 11px 28px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    letter-spacing: 0.3px;
+    transition: opacity 0.2s;
+  }
+  .btn-yellow:hover {
+    opacity: 0.88;
+  }
+
+  /* ---- Section badge ---- */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(245, 168, 0, 0.15);
+    border: 1px solid rgba(245, 168, 0, 0.35);
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #f5a800;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+  }
+  .badge-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #f5a800;
+    flex-shrink: 0;
+  }
+
+  /* ---- Calendar grid day ---- */
+  .cal-day {
+    padding: 7px 4px;
+    font-size: 12px;
+    color: #ccc;
+    border-radius: 6px;
+    cursor: pointer;
+    text-align: center;
+    transition: background 0.15s;
+  }
+  .cal-day:hover {
+    background: #333;
+  }
+  .cal-day.active {
+    background: #f5a800;
+    color: #1a1a1a;
+    font-weight: 700;
+  }
+  .cal-day.dim {
+    color: #555;
+  }
+  .cal-day.unavailable {
+    color: #444;
+    cursor: not-allowed;
+  }
+  .cal-day.unavailable:hover {
+    background: transparent;
+  }
+
+  /* ---- Nav links active state ---- */
+  .active,
+  .nav-link.active {
+    color: var(--color-yellow) !important;
+  }
+
+  /* ---- Sticky Header Scrolled State ---- */
+  header.header-scrolled {
+    background-color: white !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding-block: 0 !important;
+  }
+
+  header.header-scrolled .nav-link {
+    color: var(--color-dark) !important;
+  }
+
+  header.header-scrolled .nav-link:hover {
+    color: var(--color-yellow) !important;
+  }
+
+  /* ---- Booking Card styles ---- */
+  .booking-card {
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .booking-left {
+    border-right: 1px solid #f0f0f0;
+  }
+
+  .booking-right {
+    padding: 40px;
+    position: relative;
+  }
+
+  .cal-header-day {
+    font-size: 11px;
+    font-weight: 600;
+    color: #777;
+    text-transform: uppercase;
+    padding-bottom: 20px;
+  }
+
+  .cal-date {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 14px;
+    font-weight: 700;
+    color: #444;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin: 0 auto;
+  }
+
+  .cal-date.active-date {
+    background: rgba(0, 105, 255, 0.06);
+    color: #0069ff;
+  }
+
+  .cal-date.active-date:hover {
+    background: rgba(0, 105, 255, 0.12);
+  }
+
+  .cal-date.selected-date {
+    background: #0069ff !important;
+    color: #ffffff !important;
+  }
+
+  /* Calendly Ribbon */
+  .calendly-ribbon {
+    position: absolute;
+    top: 30px;
+    right: -35px;
+    background: #555;
+    color: #fff;
+    padding: 4px 45px;
+    font-size: 10px;
+    font-weight: 700;
+    transform: rotate(45deg);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+    pointer-events: none;
+    line-height: 1.2;
+    text-align: center;
+  }
+
+  .calendly-ribbon span {
+    display: block;
+    font-size: 8px;
+    opacity: 0.8;
+    font-weight: 400;
+  }
+}
